@@ -128,7 +128,7 @@ body {
 }
 
 .brand-chip,
-.provisional-chip {
+.release-chip {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -148,7 +148,7 @@ body {
   color: #a7f3d0;
 }
 
-.provisional-chip {
+.release-chip {
   background: rgba(246, 213, 122, 0.08);
   border: 1px solid rgba(246, 213, 122, 0.24);
   color: var(--gold-light);
@@ -431,6 +431,10 @@ body {
   gap: 14px;
 }
 
+.status-cards.feature-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .status-card {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -488,7 +492,8 @@ body {
 
 /* Responsive adjustments */
 @media (max-width: 720px) {
-  .status-cards {
+  .status-cards,
+  .status-cards.feature-grid {
     grid-template-columns: 1fr;
     max-width: 420px;
   }
