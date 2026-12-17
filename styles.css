@@ -240,7 +240,7 @@ body {
 .logo-3d-rig {
   position: relative;
   width: min(440px, 82vw);
-  aspect-ratio: 1068 / 783;
+  aspect-ratio: 1122 / 761;
   transform-style: preserve-3d;
   will-change: transform;
 }
@@ -314,11 +314,11 @@ body {
 }
 
 .logo-sheen.has-mask {
-  -webkit-mask-image: url("pokemon_jade_logo.png");
+  -webkit-mask-image: url("proyecto_jade_logo.png");
   -webkit-mask-size: contain;
   -webkit-mask-position: center;
   -webkit-mask-repeat: no-repeat;
-  mask-image: url("pokemon_jade_logo.png");
+  mask-image: url("proyecto_jade_logo.png");
   mask-size: contain;
   mask-position: center;
   mask-repeat: no-repeat;

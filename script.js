@@ -22,7 +22,7 @@
 
   for (let i = 1; i <= SLICE_COUNT; i++) {
     const slice = document.createElement("img");
-    slice.src = "pokemon_jade_logo.png";
+    slice.src = "proyecto_jade_logo.png";
     slice.alt = "";
     slice.draggable = false;
     slice.className = "logo-slice";
