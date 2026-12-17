@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokémon Jade — En desarrollo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient particle canvas -->
+  <canvas id="jade-particles" aria-hidden="true"></canvas>
+
+  <!-- Subtle atmospheric background layers -->
+  <div class="bg-atmosphere" aria-hidden="true">
+    <div class="bg-glow bg-glow-primary"></div>
+    <div class="bg-glow bg-glow-secondary"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-vignette"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-chip">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>En desarrollo</span>
+      </div>
+      <div class="provisional-chip">
+        <span>Logo provisional</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="hero" aria-label="Presentación de Pokémon Jade">
+      <!-- Interactive 3D Logo Stage -->
+      <div
+        class="logo-stage"
+        id="logo-stage"
+        tabindex="0"
+        role="img"
+        aria-label="Logo provisional en 3D de Pokémon Jade. Pasa el ratón por encima para moverlo e inclinarlo."
+      >
+        <div class="logo-aura" id="logo-aura" aria-hidden="true"></div>
+
+        <div class="logo-3d-rig" id="logo-3d-rig">
+          <!-- Dynamic shadow behind the 3D object -->
+          <div class="logo-shadow" id="logo-shadow" aria-hidden="true">
+            <img src="pokemon_jade_logo.png" alt="" draggable="false" />
+          </div>
+
+          <!-- Extruded depth slices (populated cleanly or layered for true 3D thickness) -->
+          <div class="logo-extrusion" id="logo-extrusion" aria-hidden="true"></div>
+
+          <!-- Front face with crisp artwork + masked specular sheen -->
+          <div class="logo-front">
+            <img
+              src="pokemon_jade_logo.png"
+              alt="Pokémon Jade (Logo provisional)"
+              class="logo-img"
+              draggable="false"
+            />
+            <div class="logo-sheen" id="logo-sheen" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <p class="interaction-hint">
+        <span class="hint-icon" aria-hidden="true">✦</span>
+        Pasa el ratón por encima del logo para moverlo en 3D
+      </p>
+
+      <!-- Minimal "En desarrollo" messaging without game details -->
+      <div class="status-block">
+        <div class="dev-pill">
+          <span class="dev-pill-dot" aria-hidden="true"></span>
+          <span>Proyecto en construcción</span>
+        </div>
+        <h1 class="status-title">En desarrollo<span class="typing-dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span></h1>
+        <p class="status-subtitle">
+          Aún estamos trabajando entre bastidores. Muy pronto iremos compartiendo novedades por aquí.
+        </p>
+      </div>
+
+      <div class="status-cards" aria-label="Estado actual del proyecto">
+        <article class="status-card">
+          <span class="card-label">Estado</span>
+          <strong class="card-value">En desarrollo</strong>
+          <p class="card-desc">Proyecto actualmente en fase de creación.</p>
+        </article>
+
+        <article class="status-card">
+          <span class="card-label">Identidad</span>
+          <strong class="card-value">Logo provisional</strong>
+          <p class="card-desc">El diseño mostrado es temporal.</p>
+        </article>
+
+        <article class="status-card">
+          <span class="card-label">Información</span>
+          <strong class="card-value">Próximamente...</strong>
+          <p class="card-desc">Sin detalles públicos por ahora.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Pokémon Jade &bull; Sitio en construcción &bull; Logo provisional</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
